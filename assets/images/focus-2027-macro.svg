@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+  <title id="title">Projeções Focus para os principais indicadores do Brasil em 2027</title>
+  <desc id="desc">Barras horizontais com IPCA de 5,38 por cento, crescimento real do PIB de 0,60 por cento, Selic de fim de ano de 11 por cento e câmbio de 5,55 reais por dólar. Cada indicador tem sua própria escala.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#171923}
+    .heading{font-size:21px;font-weight:700}
+    .label{font-size:17px;font-weight:600}
+    .value{font-size:18px;font-weight:700}
+    .scale{font-size:13px;fill:#687083}
+    .track{fill:#eef0f7}
+    .bar{fill:#6c5ce7}
+    .bar-blue{fill:#3778c2}
+    .bar-orange{fill:#d47c34}
+    .bar-green{fill:#32836f}
+  </style>
+  <rect width="900" height="430" rx="16" fill="#fff" stroke="#e8eaf2"/>
+  <text x="36" y="46" class="heading">Mediana do Focus para 2027</text>
+  <text x="36" y="70" class="scale">Escalas independentes; câmbio e Selic referem-se ao fim do ano</text>
+
+  <g transform="translate(36 112)">
+    <text class="label" y="0">IPCA</text>
+    <text class="value" x="390" y="0">5,38%</text>
+    <rect class="track" y="17" width="390" height="18" rx="9"/>
+    <rect class="bar" y="17" width="350.7" height="18" rx="9"/>
+    <text class="scale" y="57">0%</text><text class="scale" x="370" y="57">6%</text>
+  </g>
+  <g transform="translate(490 112)">
+    <text class="label" y="0">PIB real</text>
+    <text class="value" x="330" y="0">0,60%</text>
+    <rect class="track" y="17" width="330" height="18" rx="9"/>
+    <rect class="bar-blue" y="17" width="33" height="18" rx="9"/>
+    <text class="scale" y="57">0%</text><text class="scale" x="303" y="57">6%</text>
+  </g>
+  <g transform="translate(36 260)">
+    <text class="label" y="0">Selic no fim do ano</text>
+    <text class="value" x="390" y="0">11,00% a.a.</text>
+    <rect class="track" y="17" width="390" height="18" rx="9"/>
+    <rect class="bar-orange" y="17" width="286" height="18" rx="9"/>
+    <text class="scale" y="57">0%</text><text class="scale" x="363" y="57">15%</text>
+  </g>
+  <g transform="translate(490 260)">
+    <text class="label" y="0">Câmbio no fim do ano</text>
+    <text class="value" x="330" y="0">R$ 5,55/US$</text>
+    <rect class="track" y="17" width="330" height="18" rx="9"/>
+    <rect class="bar-green" y="17" width="305.3" height="18" rx="9"/>
+    <text class="scale" y="57">R$ 0</text><text class="scale" x="295" y="57">R$ 6/US$</text>
+  </g>
+  <text x="36" y="405" class="scale">Fonte: Focus, 18/12/2026. As barras não comparam a magnitude entre indicadores.</text>
+</svg>

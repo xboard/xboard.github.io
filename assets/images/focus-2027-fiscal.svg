@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+  <title id="title">Expectativas fiscais do Focus para 2026 a 2029</title>
+  <desc id="desc">A dívida líquida do setor público sobe de 70,20 por cento do PIB em 2026 para 81,03 por cento em 2029. O resultado primário permanece deficitário em 2026, 2027 e 2028, aproximando-se de zero em 2029.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#171923}
+    .heading{font-size:21px;font-weight:700}
+    .sub{font-size:16px;font-weight:600}
+    .axis{font-size:12px;fill:#687083}
+    .value{font-size:12px;font-weight:700}
+    .grid{stroke:#e8eaf2;stroke-width:1}
+    .debt{stroke:#6c5ce7;fill:none;stroke-width:4}
+    .primary{stroke:#d47c34;fill:none;stroke-width:4}
+  </style>
+  <rect width="900" height="430" rx="16" fill="#fff" stroke="#e8eaf2"/>
+  <text x="36" y="43" class="heading">Trajetória fiscal projetada</text>
+  <text x="40" y="87" class="sub">Dívida líquida (% do PIB)</text>
+  <text x="490" y="87" class="sub">Resultado primário (% do PIB)</text>
+  <g>
+    <line class="grid" x1="80" y1="130" x2="420" y2="130"/><line class="grid" x1="80" y1="195" x2="420" y2="195"/><line class="grid" x1="80" y1="260" x2="420" y2="260"/>
+    <text class="axis" x="39" y="135">82%</text><text class="axis" x="39" y="200">76%</text><text class="axis" x="39" y="265">70%</text>
+    <polyline class="debt" points="110,258 205,212 300,170 395,140"/>
+    <g fill="#6c5ce7"><circle cx="110" cy="258" r="5"/><circle cx="205" cy="212" r="5"/><circle cx="300" cy="170" r="5"/><circle cx="395" cy="140" r="5"/></g>
+    <text class="value" x="88" y="247">70,20</text><text class="value" x="183" y="201">74,40</text><text class="value" x="278" y="159">78,30</text><text class="value" x="373" y="129">81,03</text>
+    <text class="axis" x="99" y="286">2026</text><text class="axis" x="194" y="286">2027</text><text class="axis" x="289" y="286">2028</text><text class="axis" x="384" y="286">2029</text>
+  </g>
+  <g>
+    <line class="grid" x1="535" y1="130" x2="855" y2="130"/><line class="grid" x1="535" y1="195" x2="855" y2="195"/><line class="grid" x1="535" y1="260" x2="855" y2="260"/>
+    <text class="axis" x="496" y="135">0,0%</text><text class="axis" x="496" y="200">-0,25%</text><text class="axis" x="496" y="265">-0,50%</text>
+    <polyline class="primary" points="565,260 655,182 745,208 835,133"/>
+    <g fill="#d47c34"><circle cx="565" cy="260" r="5"/><circle cx="655" cy="182" r="5"/><circle cx="745" cy="208" r="5"/><circle cx="835" cy="133" r="5"/></g>
+    <text class="value" x="544" y="247">-0,50</text><text class="value" x="635" y="169">-0,20</text><text class="value" x="724" y="195">-0,30</text><text class="value" x="816" y="120">-0,01</text>
+    <text class="axis" x="554" y="286">2026</text><text class="axis" x="644" y="286">2027</text><text class="axis" x="734" y="286">2028</text><text class="axis" x="824" y="286">2029</text>
+  </g>
+  <text class="axis" x="36" y="365">Resultado primário negativo indica déficit antes dos juros. Cada painel tem escala própria.</text>
+  <text class="axis" x="36" y="389">Fonte: Focus, 18/12/2026; projeções para cada ano-calendário.</text>
+</svg>
