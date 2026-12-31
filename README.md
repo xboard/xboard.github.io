@@ -1,6 +1,8 @@
 # xboard.github.io
 
-Personal Blog: https://xboard.dev
+[![pages-build-deployment](https://github.com/xboard/xboard.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/xboard/xboard.github.io/actions/workflows/pages/pages-build-deployment)
+
+Personal Blog: https://xboard.github.io
 
 # Installation
 
