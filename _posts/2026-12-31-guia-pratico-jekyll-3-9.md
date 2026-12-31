@@ -242,11 +242,7 @@ Um aviso do build não é necessariamente uma falha, mas deve ser entendido ante
 Este post ativa MathJax com `mathjax: true` no front matter. Isso permite escrever uma expressão inline, como $a^2 + b^2 = c^2$, ou uma equação em bloco:
 
 $$
-\text{páginas publicadas}
-=
-\text{arquivos de conteúdo}
-\times
-\text{layouts e dados aplicáveis}
+f(x) = \frac{1}{\sigma\sqrt(2\pi)}
 $$
 
 A equação é uma ilustração, não uma fórmula do Jekyll: o resultado real depende da configuração, dos filtros e dos arquivos presentes no projeto.
