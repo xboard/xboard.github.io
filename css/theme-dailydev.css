@@ -139,8 +139,12 @@ a:hover {
 
 .post-content blockquote {
   border-left-color: var(--accent);
+  padding: 16px 20px;
+  border-radius: 8px;
+  background: var(--surface);
   color: var(--text-secondary);
   letter-spacing: 0;
+  opacity: 1;
 }
 
 .post pre,
