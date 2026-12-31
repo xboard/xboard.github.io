@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Um guia prático de Jekyll 3.9: do primeiro arquivo ao site publicado"
+title: "[Teste] Um guia prático de Jekyll 3.9: do primeiro arquivo ao site publicado"
 date: 2026-12-31 16:00:00
 tags:
   - teste
